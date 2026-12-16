@@ -1,0 +1,46 @@
+{
+  "repo": "antarctic-iceberg-daily-tracks-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "antarctic_iceberg_daily_tracks_dataset.parquet",
+      "rows": 515393,
+      "bytes": 2507804,
+      "columns": [
+        {
+          "column": "冰山",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "日期",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "纬度",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "经度",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "长",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "宽",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "来源",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "插值",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
